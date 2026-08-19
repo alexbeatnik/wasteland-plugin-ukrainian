@@ -13,8 +13,8 @@
       "kind": "theme",
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIgogICAgIHN0cm9rZT0iI2ZmYjAwMCIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiPgogIDwhLS0gQSB0dWJlIHdpdGggYSBoYWxmLWZpbGxlZCBmYWNlOiB0aGUgdGhlbWUgcGlja2VyJ3Mgam9iIGluIG9uZSBnbHlwaC4gLS0+CiAgPHJlY3QgeD0iMyIgeT0iNSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE0IiAvPgogIDxwYXRoIGQ9Ik0xMiA1djE0IiAvPgogIDxwYXRoIGQ9Ik0zIDVoOXYxNEgzeiIgZmlsbD0iI2ZmYjAwMCIgc3Ryb2tlPSJub25lIiBvcGFjaXR5PSIwLjM1IiAvPgo8L3N2Zz4K",
       "url": "https://github.com/alexbeatnik/wasteland-plugin-ukrainian/releases/download/plugins/ukrainian-1.0.2.zip",
-      "sha256": "b56517778f2f1da65a7c30c39c46d3d07c39753ccae6aa4ff6440d6a58657a32",
-      "size": 4208
+      "sha256": "e7040527f5ac089c58c029f06f0b7f6818f04272530e9ed139b8885487d32ab0",
+      "size": 3992
     }
   ]
 }
