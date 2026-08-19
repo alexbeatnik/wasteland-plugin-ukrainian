@@ -1,0 +1,12 @@
+{
+  "name": "wasteland-plugin-ukrainian",
+  "private": true,
+  "type": "module",
+  "description": "The Wasteland Next interface in Ukrainian — a dictionary and nothing else.",
+  "license": "Apache-2.0",
+  "author": "Oleksii Poliakov",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "index": "node scripts/build-index.mjs"
+  }
+}
